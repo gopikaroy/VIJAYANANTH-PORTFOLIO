@@ -14,7 +14,7 @@ export const contactSchema = z.object({
   message: z
     .string()
     .trim()
-    .min(12, "Tell me a bit more about your project (at least 12 characters).")
+    .min(12, "Please tell me a bit more about your project (at least 12 characters).")
     .max(3000, "Message must be 3000 characters or fewer."),
   company: z.string().max(0, "Invalid submission.").optional().default(""),
 });

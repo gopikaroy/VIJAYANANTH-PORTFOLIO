@@ -150,7 +150,7 @@ export function AboutSection() {
               </h3>
             </div>
             <p className="max-w-sm text-sm text-neutral-400">
-              Click any discipline to inspect deliverables and architectural focus.
+              Select any discipline to view deliverables and coordination scope.
             </p>
           </div>
 

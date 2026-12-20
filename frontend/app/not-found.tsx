@@ -9,7 +9,7 @@ export default function NotFound() {
         LOST<span className="text-[#ff2a2a]">.</span>
       </h1>
       <p className="mt-4 max-w-md text-neutral-400">
-        The route you requested does not exist in this portfolio.
+        The page you requested could not be found in this portfolio.
       </p>
       <Link
         href="/"

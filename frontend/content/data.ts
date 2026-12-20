@@ -8,7 +8,7 @@ export const siteContent: SiteContent = {
     description:
       "Designing and delivering high-performance mechanical, electrical, and plumbing systems for landmark buildings.",
     url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
-    locale: "en_US",
+    locale: "en_GB",
     keywords: [
       "Vijayanand",
       "Lead MEP Engineer",
@@ -22,7 +22,7 @@ export const siteContent: SiteContent = {
   },
   loader: {
     phrase: "THE ENGINEER YOU NEED.",
-    sublabel: "INITIALIZING PORTFOLIO",
+    sublabel: "INITIALISING PORTFOLIO",
   },
   brand: {
     firstName: "VIJAYANAND",
@@ -67,14 +67,14 @@ export const siteContent: SiteContent = {
       value: 98,
       suffix: "%",
       label: "ON-TIME HANDOVER",
-      detail: "Projects delivered to schedule and spec",
+      detail: "Delivered on schedule and to specification",
     },
     {
       id: "projects",
       value: 85,
       suffix: "+",
       label: "PROJECTS DELIVERED",
-      detail: "Commercial, residential and industrial",
+      detail: "Commercial, residential, and industrial",
     },
   ],
   marquees: {
@@ -129,7 +129,7 @@ export const siteContent: SiteContent = {
         challenge:
           "Tight floor-to-floor ceiling voids required dense routing of chilled water headers, primary ducts, and electrical risers without compromising acoustic comfort.",
         solution:
-          "Delivered federated BIM coordination with variable-flow chilled water optimization, low-velocity acoustic duct attenuation, and integrated BMS controls.",
+          "Delivered federated BIM coordination with variable-flow chilled water optimisation, low-velocity acoustic duct attenuation, and integrated BMS controls.",
         architecture: [
           "Central water-cooled chiller plant with primary-variable pumping",
           "Federated Revit MEP & Navisworks clash resolution across 42 levels",
@@ -169,12 +169,12 @@ export const siteContent: SiteContent = {
         overview:
           "End-to-end medium- and low-voltage electrical infrastructure, standby generation, earthing, and energy-efficient lighting for a multi-block corporate campus.",
         challenge:
-          "High power density tenant demands required redundant distribution paths while minimizing voltage drop across long basement cable runs.",
+          "High power density tenant demands required redundant distribution paths while minimising voltage drop across long basement cable runs.",
         solution:
           "Engineered dual-feed MV switchgear rings, busduct risers, harmonic-mitigated UPS rooms, and daylight-linked LED lighting controls.",
         architecture: [
           "Dual-redundant MV/LV substation and transformer layout",
-          "Synchronized standby generator array with automatic changeover",
+          "Synchronised standby generator array with automatic changeover",
           "Low-loss busbar trunking serving commercial floor plates",
           "DALI lighting automation with emergency exit compliance",
         ],
@@ -197,7 +197,7 @@ export const siteContent: SiteContent = {
     {
       slug: "azure-residences-plumbing",
       title: "Azure Residences – Plumbing & Drainage",
-      tagline: "Water supply, drainage and stormwater for 480 residences.",
+      tagline: "Water supply, drainage, and stormwater for 480 residences.",
       category: "Residential",
       featured: true,
       year: "2025",
@@ -239,7 +239,7 @@ export const siteContent: SiteContent = {
     {
       slug: "nova-medical-centre-mep",
       title: "Nova Medical Centre – Critical Care MEP",
-      tagline: "Medical gas, HEPA HVAC and emergency power systems.",
+      tagline: "Medical gas, HEPA HVAC, and emergency power systems.",
       category: "Commercial",
       featured: false,
       year: "2024",
@@ -263,7 +263,7 @@ export const siteContent: SiteContent = {
           "Vibration-isolated rooftop equipment preserving ward acoustics",
         ],
         highlights: [
-          "Passed full sterile commissioning and particulate validation on first test",
+          "Passed sterile commissioning and particulate validation on first test",
           "Maintained strict ambient noise compliance across inpatient wards",
           "Zero service interruptions during phased floor handovers",
         ],
@@ -281,7 +281,7 @@ export const siteContent: SiteContent = {
     {
       slug: "titan-logistics-hub-fire",
       title: "Titan Logistics Hub – Fire & Utilities",
-      tagline: "Sprinkler network, pump rooms and warehouse ventilation.",
+      tagline: "Sprinkler network, pump rooms, and warehouse ventilation.",
       category: "Industrial",
       featured: false,
       year: "2024",
@@ -305,8 +305,8 @@ export const siteContent: SiteContent = {
           "External fire hydrant ring and stormwater retention basin",
         ],
         highlights: [
-          "Full civil defence & fire safety authority approval ahead of schedule",
-          "Optimized pipe sizing reducing steel tonnage without losing pressure",
+          "Civil defence and fire safety approval achieved ahead of schedule",
+          "Optimised pipe sizing, reducing steel tonnage without pressure loss",
           "Seamless integration with high-bay LED lighting & structural bays",
         ],
         metrics: [
@@ -323,7 +323,7 @@ export const siteContent: SiteContent = {
     {
       slug: "apex-manufacturing-utilities",
       title: "Apex Manufacturing Plant – Process Utilities",
-      tagline: "Compressed air, chilled water and HT switchgear systems.",
+      tagline: "Compressed air, chilled water, and HT switchgear systems.",
       category: "Industrial",
       featured: false,
       year: "2023",
@@ -347,7 +347,7 @@ export const siteContent: SiteContent = {
           "Industrial dust and heat exhaust ventilation hoods",
         ],
         highlights: [
-          "Improved plant power factor minimizing utility demand penalties",
+          "Improved plant power factor, minimising utility demand penalties",
           "Reduced compressor room noise transmission to adjacent offices",
           "Built-in expansion provisions for future production lines",
         ],
@@ -372,12 +372,12 @@ export const siteContent: SiteContent = {
     lead: "I bridge multidisciplinary building services engineering with acoustic precision — delivering MEP systems that perform quietly and reliably for decades.",
     paragraphs: [
       "As a Lead MEP Engineer with over 12 years of experience, I lead the design, BIM coordination, and site delivery of mechanical, electrical, plumbing, and HVAC systems across landmark commercial, residential, and industrial developments.",
-      "My approach combines code rigor, clash-free coordination, and acoustic alignment: integrating plant rooms, risers, ductwork, and power distribution smoothly with architecture so buildings operate efficiently, safely, and on schedule.",
+      "My approach combines code rigour, clash-free coordination, and acoustic alignment: integrating plant rooms, risers, ductwork, and power distribution smoothly with architecture so buildings operate efficiently, safely, and on schedule.",
     ],
     signature: "Vijayanand",
     principles: [
       { label: "COORDINATION", value: "Clash-Free BIM Delivery" },
-      { label: "EFFICIENCY", value: "Energy-Optimized Systems" },
+      { label: "EFFICIENCY", value: "Energy-Optimised Systems" },
       { label: "ACOUSTICS", value: "Quiet Building Services" },
       { label: "COMPLIANCE", value: "ASHRAE, IEC & Fire Codes" },
     ],
@@ -393,7 +393,7 @@ export const siteContent: SiteContent = {
         fullDescription:
           "Complete load calculations, equipment selection, duct sizing, and plant room layouts engineered for thermal comfort, energy efficiency, and strict indoor acoustic ratings.",
         deliverables: [
-          "Cooling load & energy modeling",
+          "Cooling load & energy modelling",
           "Chilled water & VRF piping layouts",
           "Ductwork acoustic & vibration control",
         ],
@@ -447,12 +447,12 @@ export const siteContent: SiteContent = {
       { name: "Fire Fighting & Life Safety", level: 92, category: "mep", highlight: "NFPA, ESFR, Smoke Extract" },
       { name: "BIM & Revit MEP Coordination", level: 95, category: "coordination", highlight: "Navisworks, Clash Resolution" },
       { name: "Acoustic Requirements Alignment", level: 91, category: "coordination", highlight: "Vibration & Noise Control" },
-      { name: "Energy Efficiency & LEED", level: 88, category: "coordination", highlight: "Load Optimization, Metering" },
+      { name: "Energy Efficiency & LEED", level: 88, category: "coordination", highlight: "Load Optimisation, Metering" },
       { name: "Site Supervision & Handover", level: 94, category: "coordination", highlight: "T&C, Snagging, Compliance" },
     ],
     arsenalHeading: "MY ARSENAL",
     arsenalSublabel: "CORE DISCIPLINES & ENGINEERING INSTRUMENTS",
-    arsenalMeta: "13 core systems • hover to magnetize",
+    arsenalMeta: "13 core systems • hover to magnetise",
     arsenal: [
       { name: "HVAC", key: "hvac", group: "Mechanical", color: "#38BDF8" },
       { name: "MV/LV Power", key: "electrical", group: "Electrical", color: "#FFD43B" },
@@ -470,7 +470,7 @@ export const siteContent: SiteContent = {
     ],
   },
   testimonials: {
-    eyebrow: "SIGNAL FROM COLLABORATORS",
+    eyebrow: "CLIENT & PEER FEEDBACK",
     heading: "KIND WORDS.",
     items: [
       {
@@ -484,7 +484,7 @@ export const siteContent: SiteContent = {
       {
         id: "t2",
         quote:
-          "Rare balance of technical code rigor and practical site foresight. His power distribution design delivered resilient uptime ahead of schedule.",
+          "Rare balance of technical code rigour and practical site foresight. His power distribution design delivered resilient uptime ahead of schedule.",
         author: "Priya Menon",
         role: "Chief Architect",
         company: "Meridian Estates",
@@ -513,7 +513,7 @@ export const siteContent: SiteContent = {
     subheading:
       "Planning a commercial, residential, or industrial development? Reach out to discuss MEP design, BIM coordination, or leadership roles.",
     availabilityNote: "Currently available for MEP advisory & lead engineering engagements.",
-    responseTime: "Avg. response under 24 hours",
+    responseTime: "Typical response within 24 hours",
   },
   socials: [
     {
@@ -532,7 +532,7 @@ export const siteContent: SiteContent = {
   footer: {
     watermark: "VIJAYANAND.",
     copyrightOwner: "Vijayanand",
-    note: "Lead MEP Engineer • Building Services & BIM Coordination.",
+    note: "Lead MEP Engineer • Building Services & BIM Coordination",
   },
 };
 

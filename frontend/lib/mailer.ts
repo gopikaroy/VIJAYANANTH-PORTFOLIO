@@ -32,7 +32,7 @@ function buildHtml(payload: OutgoingContactMessage): string {
   return `
     <div style="background:#050505;color:#ffffff;font-family:Inter,Arial,sans-serif;padding:32px;">
       <div style="max-width:600px;margin:0 auto;border:1px solid rgba(225,6,0,0.45);border-radius:16px;padding:28px;background:#0d0909;">
-        <p style="font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#ff2a2a;margin:0 0 8px;">New Portfolio Inquiry</p>
+        <p style="font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#ff2a2a;margin:0 0 8px;">New MEP Portfolio Enquiry</p>
         <h1 style="font-size:24px;margin:0 0 20px;color:#ffffff;">${safeName}</h1>
         <p style="margin:0 0 10px;color:#a3a3a3;font-size:14px;"><strong style="color:#fff;">Reply-To:</strong> ${safeEmail}</p>
         <div style="margin-top:20px;padding:18px;border-radius:12px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);line-height:1.65;font-size:15px;color:#f5f5f5;">
@@ -48,7 +48,7 @@ function buildHtml(payload: OutgoingContactMessage): string {
 
 function buildText(payload: OutgoingContactMessage): string {
   return [
-    "New Portfolio Inquiry",
+    "New MEP Portfolio Enquiry",
     `Name: ${payload.name}`,
     `Email: ${payload.email}`,
     `Submitted: ${payload.submittedAt}`,
@@ -58,9 +58,9 @@ function buildText(payload: OutgoingContactMessage): string {
 }
 
 export async function sendContactEmail(payload: OutgoingContactMessage): Promise<DeliveryResult> {
-  const to = process.env.CONTACT_TO_EMAIL || "hello@vijayanand.dev";
-  const from = process.env.CONTACT_FROM_EMAIL || "Vijayanand Portfolio <onboarding@resend.dev>";
-  const subject = `New Portfolio Message from ${payload.name}`;
+  const to = process.env.CONTACT_TO_EMAIL || "hello@vijayanand-mep.com";
+  const from = process.env.CONTACT_FROM_EMAIL || "Vijayanand MEP Portfolio <onboarding@resend.dev>";
+  const subject = `New MEP Portfolio Message from ${payload.name}`;
   const html = buildHtml(payload);
   const text = buildText(payload);
 
