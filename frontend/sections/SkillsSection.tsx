@@ -162,7 +162,7 @@ export function SkillsSection() {
               </h3>
             </div>
             <p className="font-mono text-[11px] tracking-[0.14em] text-neutral-400 uppercase">
-              {siteContent.skills.arsenal.length} technologies • hover to magnetize
+              {siteContent.skills.arsenalMeta}
             </p>
           </div>
 

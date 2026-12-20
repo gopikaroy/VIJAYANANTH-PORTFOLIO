@@ -4,8 +4,8 @@ import { useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowRight, ExternalLink, X } from "lucide-react";
-import { SiGithub } from "react-icons/si";
+import { ArrowRight, ExternalLink, FileText, X } from "lucide-react";
+import { siteContent } from "@/content/data";
 import type { Project } from "@/types/portfolio";
 
 interface ProjectModalProps {
@@ -147,7 +147,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                     className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/[0.05] px-4 py-2 text-xs font-medium tracking-[0.12em] text-white uppercase transition-colors hover:border-[#ff2a2a] hover:bg-[#e10600]/20"
                   >
                     <ExternalLink className="h-3.5 w-3.5" />
-                    Live Demo
+                    {siteContent.projectsSection.primaryActionLabel}
                   </a>
                   <a
                     href={project.githubUrl}
@@ -155,8 +155,8 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                     rel="noreferrer"
                     className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/[0.05] px-4 py-2 text-xs font-medium tracking-[0.12em] text-white uppercase transition-colors hover:border-[#ff2a2a] hover:bg-[#e10600]/20"
                   >
-                    <SiGithub className="h-3.5 w-3.5" />
-                    Source
+                    <FileText className="h-3.5 w-3.5" />
+                    {siteContent.projectsSection.secondaryActionLabel}
                   </a>
                 </div>
 

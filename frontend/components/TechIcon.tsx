@@ -1,35 +1,35 @@
 import type { ComponentType } from "react";
-import { FaAws } from "react-icons/fa6";
 import {
-  SiDjango,
-  SiDocker,
-  SiFigma,
-  SiGit,
-  SiMongodb,
-  SiNextdotjs,
-  SiNodedotjs,
-  SiPostgresql,
-  SiPython,
-  SiReact,
-  SiTailwindcss,
-  SiTypescript,
-} from "react-icons/si";
+  AudioLines,
+  Box,
+  Compass,
+  Cpu,
+  Droplets,
+  Fan,
+  Flame,
+  Gauge,
+  Ruler,
+  ShieldCheck,
+  Thermometer,
+  Wind,
+  Zap,
+} from "lucide-react";
 import type { TechIconKey } from "@/types/portfolio";
 
 const ICON_MAP: Record<TechIconKey, ComponentType<{ className?: string; style?: React.CSSProperties }>> = {
-  react: SiReact,
-  nextjs: SiNextdotjs,
-  typescript: SiTypescript,
-  nodejs: SiNodedotjs,
-  django: SiDjango,
-  python: SiPython,
-  postgresql: SiPostgresql,
-  mongodb: SiMongodb,
-  tailwind: SiTailwindcss,
-  docker: SiDocker,
-  git: SiGit,
-  aws: FaAws,
-  figma: SiFigma,
+  hvac: Wind,
+  electrical: Zap,
+  plumbing: Droplets,
+  fire: Flame,
+  bim: Box,
+  cad: Compass,
+  bms: Cpu,
+  ventilation: Fan,
+  hydronics: Thermometer,
+  energy: Gauge,
+  acoustics: AudioLines,
+  controls: Ruler,
+  codes: ShieldCheck,
 };
 
 interface TechIconProps {

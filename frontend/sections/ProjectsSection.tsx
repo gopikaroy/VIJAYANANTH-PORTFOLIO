@@ -6,8 +6,7 @@ import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowUpRight, ExternalLink } from "lucide-react";
-import { SiGithub } from "react-icons/si";
+import { ArrowUpRight, ExternalLink, FileText } from "lucide-react";
 import { siteContent } from "@/content/data";
 import { SplitReveal } from "@/components/SplitReveal";
 import { ProjectModal } from "@/components/ProjectModal";
@@ -15,7 +14,7 @@ import { usePrefersReducedMotion } from "@/hooks/usePrefersReducedMotion";
 import { cn } from "@/lib/utils";
 import type { Project, ProjectCategory } from "@/types/portfolio";
 
-const CATEGORIES: ProjectCategory[] = ["All", "Web", "Full-stack", "UI"];
+const CATEGORIES: ProjectCategory[] = ["All", "Commercial", "Residential", "Industrial"];
 
 const FLY_ORIGINS = [
   { x: -160, y: -60, rot: -10 },
@@ -105,7 +104,7 @@ function ProjectTiltCard({
                 target="_blank"
                 rel="noreferrer"
                 onClick={(e) => e.stopPropagation()}
-                aria-label={`Open ${project.title} live demo`}
+                aria-label={`Open ${project.title} project brief`}
                 className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/25 bg-black/80 text-white backdrop-blur-md transition-colors hover:border-[#ff2a2a] hover:bg-[#e10600]"
               >
                 <ExternalLink className="h-3.5 w-3.5" />
@@ -115,10 +114,10 @@ function ProjectTiltCard({
                 target="_blank"
                 rel="noreferrer"
                 onClick={(e) => e.stopPropagation()}
-                aria-label={`Open ${project.title} GitHub repository`}
+                aria-label={`Open ${project.title} engineering summary`}
                 className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/25 bg-black/80 text-white backdrop-blur-md transition-colors hover:border-[#ff2a2a] hover:bg-[#e10600]"
               >
-                <SiGithub className="h-3.5 w-3.5" />
+                <FileText className="h-3.5 w-3.5" />
               </a>
             </div>
             <Link

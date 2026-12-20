@@ -221,7 +221,7 @@ export function ContactSection() {
                   name="message"
                   required
                   rows={5}
-                  placeholder="Tell me about your product, timeline, and goals..."
+                  placeholder="Tell me about your building project, MEP scope, and timeline..."
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   aria-invalid={Boolean(fieldErrors.message)}

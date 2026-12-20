@@ -1,4 +1,4 @@
-export type ProjectCategory = "All" | "Web" | "Full-stack" | "UI";
+export type ProjectCategory = "All" | "Commercial" | "Residential" | "Industrial";
 
 export interface NavItem {
   label: string;
@@ -61,24 +61,24 @@ export interface ServiceItem {
 export interface SkillItem {
   name: string;
   level: number;
-  category: "frontend" | "backend";
+  category: "mep" | "coordination";
   highlight: string;
 }
 
 export type TechIconKey =
-  | "react"
-  | "nextjs"
-  | "typescript"
-  | "nodejs"
-  | "django"
-  | "python"
-  | "postgresql"
-  | "mongodb"
-  | "tailwind"
-  | "docker"
-  | "git"
-  | "aws"
-  | "figma";
+  | "hvac"
+  | "electrical"
+  | "plumbing"
+  | "fire"
+  | "bim"
+  | "cad"
+  | "bms"
+  | "ventilation"
+  | "hydronics"
+  | "energy"
+  | "acoustics"
+  | "controls"
+  | "codes";
 
 export interface ArsenalItem {
   name: string;
@@ -125,6 +125,8 @@ export interface SiteContent {
   hero: {
     portraitSrc: string;
     portraitAlt: string;
+    focusLabel: string;
+    focusValue: string;
     primaryCta: { label: string; href: string };
     secondaryCta: { label: string; href: string };
     resumeCtaLabel: string;
@@ -140,6 +142,8 @@ export interface SiteContent {
     heading: string;
     sublabel: string;
     description: string;
+    primaryActionLabel: string;
+    secondaryActionLabel: string;
   };
   projects: Project[];
   about: {
@@ -165,6 +169,7 @@ export interface SiteContent {
     items: SkillItem[];
     arsenalHeading: string;
     arsenalSublabel: string;
+    arsenalMeta: string;
     arsenal: ArsenalItem[];
   };
   testimonials: {

@@ -2,8 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight, CheckCircle2, ExternalLink } from "lucide-react";
-import { SiGithub } from "react-icons/si";
+import { ArrowLeft, ArrowRight, CheckCircle2, ExternalLink, FileText } from "lucide-react";
 import { getAdjacentProjects, getProjectBySlug, siteContent } from "@/content/data";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/sections/Footer";
@@ -81,7 +80,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
               className="btn-shimmer inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#e10600] to-[#ff5500] px-6 py-3 text-xs font-bold tracking-[0.15em] text-white uppercase shadow-[0_0_26px_rgba(225,6,0,0.55)]"
             >
               <ExternalLink className="h-4 w-4" />
-              Visit Live Site
+              {siteContent.projectsSection.primaryActionLabel}
             </a>
             <a
               href={project.githubUrl}
@@ -89,8 +88,8 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
               rel="noreferrer"
               className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/[0.04] px-6 py-3 text-xs font-semibold tracking-[0.15em] text-white uppercase transition-colors hover:border-[#ff2a2a] hover:bg-[#e10600]/15"
             >
-              <SiGithub className="h-4 w-4" />
-              View Source
+              <FileText className="h-4 w-4" />
+              {siteContent.projectsSection.secondaryActionLabel}
             </a>
           </div>
         </header>
@@ -177,7 +176,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
             </div>
 
             <div className="glass-panel rounded-3xl p-6">
-              <h2 className="eyebrow text-[#ff6a00]">Tech Stack</h2>
+              <h2 className="eyebrow text-[#ff6a00]">Systems & Standards</h2>
               <div className="mt-4 flex flex-wrap gap-2">
                 {project.techStack.map((tech) => (
                   <span

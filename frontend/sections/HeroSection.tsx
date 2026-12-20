@@ -285,10 +285,10 @@ export function HeroSection() {
                 className="glass-panel absolute right-2 bottom-8 z-20 hidden rounded-2xl px-4 py-3 shadow-[0_14px_40px_rgba(0,0,0,0.6)] sm:block lg:right-4"
               >
                 <p className="font-mono text-[10px] tracking-[0.18em] text-[#ff6a00] uppercase">
-                  CURRENT FOCUS
+                  {siteContent.hero.focusLabel}
                 </p>
                 <p className="mt-1 text-xs font-semibold text-white">
-                  Next.js • Django • TypeScript
+                  {siteContent.hero.focusValue}
                 </p>
               </motion.div>
             </div>
